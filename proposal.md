@@ -25,7 +25,7 @@ Mobile audit of https://el3oss1.github.io/dot-bookstore-page/
 
 ## 3. Goals
 
-- Score 90+ in all four Lighthouse categories on Mobile.
+- Score 90+ in all four Lighthouse categories on Mobile by the end of Phase 1.
 - Keep Largest Contentful Paint under 2.5 s on Mobile.
 - A customer can find a book and send a "Notify me" request in under 1 minute.
 
